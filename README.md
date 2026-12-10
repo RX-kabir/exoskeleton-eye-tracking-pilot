@@ -99,6 +99,4 @@ To start from the raw recordings, put the five workbooks in `data/raw/` (see the
 Raw recordings are withheld in this anonymous version and can be provided to reviewers on request.
 The derived per-recording feature table, all result tables and all code are included.
 
-## License
 
-MIT, see `LICENSE`.
