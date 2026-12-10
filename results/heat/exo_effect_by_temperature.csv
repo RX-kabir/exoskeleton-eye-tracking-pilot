@@ -1,0 +1,13 @@
+temperature,feature,name,exo_dz,n_on_higher,n
+22 C,blink_rate,Blink rate,0.7396757784439706,8,10
+22 C,ibi_cv,Blink irregularity,0.32869571823679145,7,8
+22 C,ea_mean,Eyelid mean,-1.294627773263061,1,10
+22 C,ea_p90,Eyelid 90th pct,-1.0855601965737156,2,10
+22 C,pd_kurt,Pupil kurtosis,0.10274602049769455,5,10
+22 C,pd_mean,Pupil mean,0.4583940770434852,8,10
+31 C,blink_rate,Blink rate,0.4738197620941906,7,10
+31 C,ibi_cv,Blink irregularity,0.2917212556548318,7,8
+31 C,ea_mean,Eyelid mean,-1.0440488830475905,2,10
+31 C,ea_p90,Eyelid 90th pct,-0.5587551436250233,2,10
+31 C,pd_kurt,Pupil kurtosis,0.4726831461249015,8,10
+31 C,pd_mean,Pupil mean,-0.19323186104709994,4,10

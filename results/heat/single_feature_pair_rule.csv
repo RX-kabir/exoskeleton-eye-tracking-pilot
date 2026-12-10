@@ -1,0 +1,34 @@
+feature,name,pairs_hot_higher,pairs
+pd_mean,Pupil mean,12,20
+pd_med,Pupil median,11,20
+pd_sd,Pupil SD,9,20
+pd_cv,Pupil CV,8,20
+pd_p10,Pupil 10th pct,15,20
+pd_p90,Pupil 90th pct,12,20
+pd_skew,Pupil skew,10,20
+pd_kurt,Pupil kurtosis,11,20
+pd_slope,Pupil slope,11,20
+pd_speed,Pupil speed,8,20
+pd_asym,Pupil L-R abs diff,8,20
+pdL,Pupil left,12,20
+pdR,Pupil right,10,20
+pd_LminusR,Pupil L minus R,9,20
+pd_vlf,Pupil power 0.04-0.15 Hz,0,20
+pd_lf,Pupil power 0.15-0.5 Hz,8,20
+pd_mf,Pupil power 0.5-1.5 Hz,7,20
+pd_hf,Pupil power 1.5-4 Hz,7,20
+ea_mean,Eyelid mean,9,20
+ea_sd,Eyelid SD,15,20
+ea_p10,Eyelid 10th pct,8,20
+ea_p90,Eyelid 90th pct,15,20
+ea_skew,Eyelid skew,13,20
+ea_L,Eyelid left,11,20
+ea_R,Eyelid right,9,20
+ea_LminusR,Eyelid L minus R,14,20
+blink_rate,Blink rate,13,20
+perclos,Eye-closure fraction,9,20
+blink_frac,Time eyes closed,9,20
+ibi_cv,Blink irregularity,9,16
+pd_ea_corr,Pupil-eyelid correlation,10,20
+pd_over_ea,Pupil / eyelid ratio,9,20
+loss,Data loss (fraction masked),10,20

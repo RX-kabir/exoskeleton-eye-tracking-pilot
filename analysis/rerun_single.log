@@ -1,0 +1,42 @@
+    model        norm  ref_excludes_self    C  correct  n   acc
+     pair person_task              False 0.03       32 40 0.800
+     pair person_task              False 0.10       31 40 0.775
+     pair person_task              False 0.30       31 40 0.775
+     pair person_task              False 1.00       31 40 0.775
+     pair person_task               True 0.03       31 40 0.775
+     pair person_task               True 0.10       27 40 0.675
+     pair person_task               True 0.30       27 40 0.675
+     pair person_task               True 1.00       27 40 0.675
+     pair      person              False 0.03       28 40 0.700
+     pair      person              False 0.10       28 40 0.700
+     pair      person              False 0.30       28 40 0.700
+     pair      person              False 1.00       28 40 0.700
+     pair      person               True 0.03       27 40 0.675
+     pair      person               True 0.10       25 40 0.625
+     pair      person               True 0.30       24 40 0.600
+     pair      person               True 1.00       24 40 0.600
+pointwise person_task              False 0.03       31 40 0.775
+pointwise person_task              False 0.10       33 40 0.825
+pointwise person_task              False 0.30       33 40 0.825
+pointwise person_task              False 1.00       32 40 0.800
+pointwise person_task               True 0.03       31 40 0.775
+pointwise person_task               True 0.10       30 40 0.750
+pointwise person_task               True 0.30       31 40 0.775
+pointwise person_task               True 1.00       29 40 0.725
+pointwise      person              False 0.03       29 40 0.725
+pointwise      person              False 0.10       30 40 0.750
+pointwise      person              False 0.30       30 40 0.750
+pointwise      person              False 1.00       29 40 0.725
+pointwise      person               True 0.03       29 40 0.725
+pointwise      person               True 0.10       28 40 0.700
+pointwise      person               True 0.30       28 40 0.700
+pointwise      person               True 1.00       27 40 0.675
+
+PRE-DECLARED (pair weights, person_task, reference excludes self, C=0.1): 27/40 = 0.675, CI ConfidenceInterval(low=0.5087051245215496, high=0.8142710332370467)
+pid    PP1  PP2  PP3  PP4  PP5
+sum      5    4    7    7    4
+count    8    8    8    8    8
+task   MH  TR
+sum    13  14
+count  20  20
+permutation p (500 perms) = 0.0439

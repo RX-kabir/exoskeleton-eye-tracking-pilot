@@ -1,0 +1,132 @@
+TRIALS: 40 (duplicates flagged: [])
+Data loss (fraction of samples masked) per trial: median 0.139, max 0.530
+      mean    max
+pid              
+PP1  0.122  0.253
+PP2  0.101  0.137
+PP3  0.126  0.197
+PP4  0.168  0.261
+PP5  0.357  0.530
+
+Analysis set: 40 trials (duplicate trial removed)
+
+=== MIXED MODELS: feature ~ exo*heat*tr + order + (1|pid) ===
+   feature        term    coef     se     p
+   pd_mean         exo   0.298  0.157 0.057
+   pd_mean        heat   0.178  0.158 0.260
+   pd_mean    exo:heat  -0.283  0.222 0.203
+   pd_mean          tr   0.354  0.157 0.024
+   pd_mean      exo:tr  -0.145  0.222 0.514
+   pd_mean     heat:tr  -0.030  0.222 0.891
+   pd_mean exo:heat:tr   0.004  0.313 0.989
+   pd_mean       order  -0.042  0.036 0.238
+   pd_mean     pid Var   0.525  0.492 0.287
+     pd_sd         exo   0.068  0.027 0.012
+     pd_sd        heat   0.023  0.027 0.406
+     pd_sd    exo:heat  -0.097  0.038 0.011
+     pd_sd          tr   0.043  0.027 0.112
+     pd_sd      exo:tr  -0.098  0.038 0.010
+     pd_sd     heat:tr  -0.010  0.038 0.793
+     pd_sd exo:heat:tr   0.077  0.054 0.154
+     pd_sd       order  -0.025  0.006 0.000
+     pd_sd     pid Var   0.819  0.715 0.252
+   ea_mean         exo  -0.546  0.310 0.078
+   ea_mean        heat  -0.151  0.313 0.630
+   ea_mean    exo:heat   0.373  0.439 0.396
+   ea_mean          tr   0.393  0.310 0.205
+   ea_mean      exo:tr   0.079  0.438 0.857
+   ea_mean     heat:tr   0.386  0.438 0.379
+   ea_mean exo:heat:tr  -0.461  0.620 0.457
+   ea_mean       order   0.159  0.071 0.025
+   ea_mean     pid Var   4.950  3.845 0.198
+blink_rate         exo  16.489  8.663 0.057
+blink_rate        heat   8.917  8.735 0.307
+blink_rate    exo:heat -12.727 12.264 0.299
+blink_rate          tr -12.685  8.654 0.143
+blink_rate      exo:tr -13.208 12.239 0.280
+blink_rate     heat:tr -10.567 12.239 0.388
+blink_rate exo:heat:tr  17.091 17.308 0.323
+blink_rate       order   1.744  1.975 0.377
+blink_rate     pid Var   2.980  2.353 0.205
+   perclos         exo   0.036  0.022 0.110
+   perclos        heat   0.016  0.023 0.481
+   perclos    exo:heat  -0.023  0.032 0.469
+   perclos          tr  -0.039  0.022 0.085
+   perclos      exo:tr  -0.019  0.032 0.551
+   perclos     heat:tr  -0.020  0.032 0.527
+   perclos exo:heat:tr   0.026  0.045 0.567
+   perclos       order   0.003  0.005 0.508
+   perclos     pid Var   2.401  1.914 0.210
+
+=== WITHIN-PERSON PERMUTATION (trial level, 5000 shuffles; permuting whole sessions) ===
+   feature         effect  mean_diff  n_pos  n_people  p_perm
+   pd_mean            exo      0.086      3         5   0.405
+   pd_mean           heat      0.006      3         5   0.961
+   pd_mean           task      0.267      5         5   0.000
+   pd_mean  exo [MH only]      0.157      5         5   0.028
+   pd_mean  exo [TR only]      0.014      3         5   0.941
+   pd_mean heat [MH only]      0.020      3         5   0.803
+   pd_mean heat [TR only]     -0.008      3         5   0.971
+     pd_sd            exo     -0.010      2         5   0.582
+     pd_sd           heat     -0.022      2         5   0.247
+     pd_sd           task      0.008      2         5   0.639
+     pd_sd  exo [MH only]      0.019      3         5   0.517
+     pd_sd  exo [TR only]     -0.040      0         5   0.089
+     pd_sd heat [MH only]     -0.036      1         5   0.212
+     pd_sd heat [TR only]     -0.008      2         5   0.769
+   ea_mean            exo     -0.435      0         5   0.047
+   ea_mean           heat      0.177      3         5   0.438
+   ea_mean           task      0.510      5         5   0.000
+   ea_mean  exo [MH only]     -0.359      0         5   0.102
+   ea_mean  exo [TR only]     -0.511      0         5   0.028
+   ea_mean heat [MH only]      0.099      2         5   0.650
+   ea_mean heat [TR only]      0.254      2         5   0.323
+blink_rate            exo      7.795      5         5   0.017
+blink_rate           heat      2.241      3         5   0.500
+blink_rate           task    -20.300      0         5   0.000
+blink_rate  exo [MH only]     10.126      5         5   0.034
+blink_rate  exo [TR only]      5.463      4         5   0.118
+blink_rate heat [MH only]      3.252      3         5   0.560
+blink_rate heat [TR only]      1.230      3         5   0.739
+   perclos            exo      0.021      5         5   0.008
+   perclos           heat      0.002      3         5   0.812
+   perclos           task     -0.052      0         5   0.000
+   perclos  exo [MH only]      0.024      4         5   0.045
+   perclos  exo [TR only]      0.018      5         5   0.013
+   perclos heat [MH only]      0.006      3         5   0.708
+   perclos heat [TR only]     -0.001      2         5   0.849
+
+Primary effects with Holm correction (15 tests):
+   feature effect  mean_diff  n_pos  p_perm  p_holm
+   pd_mean    exo      0.086      3   0.405   1.000
+   pd_mean   heat      0.006      3   0.961   1.000
+   pd_mean   task      0.267      5   0.000   0.003
+     pd_sd    exo     -0.010      2   0.582   1.000
+     pd_sd   heat     -0.022      2   0.247   1.000
+     pd_sd   task      0.008      2   0.639   1.000
+   ea_mean    exo     -0.435      0   0.047   0.427
+   ea_mean   heat      0.177      3   0.438   1.000
+   ea_mean   task      0.510      5   0.000   0.005
+blink_rate    exo      7.795      5   0.017   0.170
+blink_rate   heat      2.241      3   0.500   1.000
+blink_rate   task    -20.300      0   0.000   0.003
+   perclos    exo      0.021      5   0.008   0.090
+   perclos   heat      0.002      3   0.812   1.000
+   perclos   task     -0.052      0   0.000   0.003
+
+=== SENSITIVITY: drop trials with >20% masked samples ===
+trials kept 30 of 40
+              coef      p
+Intercept    3.614  0.000
+exo          0.337  0.139
+heat         0.209  0.318
+exo:heat    -0.466  0.154
+tr           0.376  0.072
+exo:tr      -0.201  0.515
+heat:tr     -0.037  0.899
+exo:heat:tr  0.071  0.872
+order       -0.059  0.249
+pid Var      0.230  0.463
+
+=== Variance share of pd_mean (person ICC from null model) ===
+ICC(person) = 0.28

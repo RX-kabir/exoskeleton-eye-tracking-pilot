@@ -1,0 +1,5 @@
+stage,ms_median,ms_p95
+Load one recording from Excel (offline only),211.05003749994466,222.17537750011616
+Signal cleaning + 32 features,4.006699999990815,5.4490199993779225
+Normalisation (z-score),0.655800000004092,
+Prediction (logistic regression),0.7005999996181345,0.9315050006989622

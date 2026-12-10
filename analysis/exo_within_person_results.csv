@@ -1,0 +1,13 @@
+features,model,window_acc,trial_acc,session_acc,n_sessions
+pupil only,LogReg,0.357,0.41,0.35,20
+pupil only,ExtraTrees,0.433,0.41,0.4,20
+eyelid+blink only,LogReg,0.429,0.41,0.4,20
+pupil only,RandForest,0.355,0.385,0.35,20
+pupil+eyelid,ExtraTrees,0.402,0.385,0.35,20
+pupil only,SVM-RBF,0.4,0.359,0.4,20
+pupil+eyelid,LogReg,0.36,0.359,0.35,20
+eyelid+blink only,ExtraTrees,0.379,0.359,0.25,20
+pupil+eyelid,RandForest,0.352,0.359,0.3,20
+eyelid+blink only,RandForest,0.357,0.333,0.35,20
+pupil+eyelid,SVM-RBF,0.331,0.308,0.3,20
+eyelid+blink only,SVM-RBF,0.314,0.282,0.2,20

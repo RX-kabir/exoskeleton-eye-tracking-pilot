@@ -1,0 +1,9 @@
+A ensemble of all 96 configs, single-trial decision: 27/39 = 0.692 (binomial p=0.0119)
+A' balanced assignment per person (top-2 of 4 sessions = exo): 14/20 sessions = 0.700
+B paired, trial pairs (person x task x temperature): 14/19 = 0.737 (binomial p=0.0318; ties=0)
+B paired, session pairs (person x temperature, MH+TR pooled): 8/10 = 0.800 (binomial p=0.0547)
+   pairs in MH: 7/10 = 0.700
+   pairs in TR: 7/9 = 0.778
+C pairwise-difference logistic model (LOPO): 17/19 = 0.895 (binomial p=0.0004)
+D sign-vote rule learned on other 4 people (LOPO): 16/19 = 0.842 (binomial p=0.0022)
+Permutation test for B not run (NPERM=0). See exo_v3_pairs_check.py for the permutation test of protocol C (p=0.005, 2000 perms).

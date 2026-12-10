@@ -1,0 +1,7 @@
+,0
+environment,"13th Gen Intel(R) Core(TM) i5-13500HX, 24 GB RAM, Windows 11, Python 3.13.3, scikit-learn 1.8.0"
+recordings,40
+median_recording_s,30.994999999999997
+online_total_ms,5.363099999613041
+feature_ms_per_minute_of_data,8.122367983004004
+realtime_factor,7543.177788729927

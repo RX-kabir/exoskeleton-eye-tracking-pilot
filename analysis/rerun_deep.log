@@ -1,0 +1,27 @@
+         n  trials
+scale             
+10s    196      40
+20s     71      23
+5s     449      40
+trial   40      40
+
+Top 10 configs (NOT nested; optimistic):
+ scale  feats        norm      model  trial_acc  n
+trial    all person_task     LogReg      0.825 40
+  10s    all person_task        SVM      0.775 40
+trial    all person_task        SVM      0.775 40
+   5s    all person_task        SVM      0.750 40
+  10s eyelid person_task        SVM      0.750 40
+   5s    all      person   LogRegL1      0.750 40
+trial    all person_task ExtraTrees      0.750 40
+  20s eyelid      person        SVM      0.739 23
+  20s eyelid person_task ExtraTrees      0.739 23
+  20s  pupil person_task   LogRegL1      0.739 23
+median over all 96 configs: 0.651
+PP1 outer trial acc 0.67 (6 trials) | chosen on inner data: ('20s', 'pupil', 'person', 'ExtraTrees') inner 0.824
+PP2 outer trial acc 0.62 (8 trials) | chosen on inner data: ('trial', 'all', 'person_task', 'LogReg') inner 0.812
+PP3 outer trial acc 0.88 (8 trials) | chosen on inner data: ('trial', 'all', 'person_task', 'LogReg') inner 0.844
+PP4 outer trial acc 0.62 (8 trials) | chosen on inner data: ('5s', 'all', 'person_task', 'SVM') inner 0.812
+PP5 outer trial acc 0.62 (8 trials) | chosen on inner data: ('5s', 'all', 'person', 'LogRegL1') inner 0.844
+
+NESTED leave-one-person-out trial accuracy: 0.684  (26/38 trials)

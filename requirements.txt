@@ -1,0 +1,8 @@
+# Versions the analysis was run and re-tested with (Python 3.13)
+numpy>=2.2
+pandas>=3.0
+scipy>=1.17
+scikit-learn>=1.8
+statsmodels>=0.15
+matplotlib>=3.10
+openpyxl>=3.1

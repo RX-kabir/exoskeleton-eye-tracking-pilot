@@ -1,0 +1,6 @@
+PP1 ('pair', 'person_task', False, 0.1) inner 0.812 outer 6/8
+PP2 ('pair', 'person_task', False, 0.03) inner 0.844 outer 5/8
+PP3 ('pointwise', 'person_task', False, 0.3) inner 0.844 outer 7/8
+PP4 ('pair', 'person_task', False, 0.03) inner 0.781 outer 8/8
+PP5 ('pointwise', 'person_task', False, 0.3) inner 0.875 outer 6/8
+NESTED single-recording accuracy: 32/40 = 0.800

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+# raw eye-tracking recordings are not part of this repository
+data/raw/*
+!data/raw/README.md
+results/rebuilt_package/
